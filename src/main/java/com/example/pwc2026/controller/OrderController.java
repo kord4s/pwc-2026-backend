@@ -33,7 +33,7 @@ public class OrderController {
         return orders;
     }
 
-    @GetMapping("{id}")
+    @GetMapping("/id/{id}")
     public Order getOrderById(@PathVariable String id) throws ExecutionException, InterruptedException{
         Order order = orderService.getOrderById(id);
         if(order == null){
